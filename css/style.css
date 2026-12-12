@@ -3,6 +3,13 @@
    Mobile-first · Dark theme · Neon lime accent
    ========================================================= */
 
+/* ---------- 0. Fonts (self-hosted: no visitor data goes to Google — GDPR) ---------- */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../assets/fonts/inter-variable.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 600; font-display: swap; src: url("../assets/fonts/barlow-condensed-600.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/barlow-condensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 800; font-display: swap; src: url("../assets/fonts/barlow-condensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-style: italic; font-weight: 800; font-display: swap; src: url("../assets/fonts/barlow-condensed-800-italic.woff2") format("woff2"); }
+
 /* ---------- 1. Design tokens ---------- */
 :root {
   --bg: #0a0a0a;
@@ -404,7 +411,7 @@ button { cursor: pointer; background: none; border: 0; }
   background:
     linear-gradient(180deg, rgba(10,10,10,0.55) 0%, rgba(10,10,10,0.35) 40%, var(--bg) 100%),
     linear-gradient(90deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.7) 45%, rgba(10,10,10,0.2) 100%),
-    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=75") center / cover no-repeat,
+    url("../assets/images/hero-gym-floor.webp") center / cover no-repeat,
     radial-gradient(circle at 75% 30%, rgba(182, 255, 46, 0.15), transparent 50%),
     #0d0d0d;
   transform: scale(1.06);
@@ -683,7 +690,7 @@ button { cursor: pointer; background: none; border: 0; }
   position: absolute; inset: 0; z-index: -1;
   background:
     linear-gradient(180deg, var(--bg) 0%, rgba(10,10,10,0.88) 30%, rgba(10,10,10,0.88) 70%, var(--bg) 100%),
-    url("https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat fixed,
+    url("../assets/images/why-background.webp") center / cover no-repeat fixed,
     var(--bg);
 }
 @media (hover: none) { .why__bg { background-attachment: scroll; } }
@@ -1038,7 +1045,7 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
   background:
     linear-gradient(180deg, rgba(246,247,244,0.55) 0%, rgba(246,247,244,0.35) 40%, var(--bg) 100%),
     linear-gradient(90deg, rgba(246,247,244,0.96) 0%, rgba(246,247,244,0.8) 45%, rgba(246,247,244,0.25) 100%),
-    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=75") center / cover no-repeat,
+    url("../assets/images/hero-gym-floor.webp") center / cover no-repeat,
     #e9ece4;
 }
 :root[data-theme="light"] .hero__title em { text-shadow: none; }
@@ -1064,7 +1071,7 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 :root[data-theme="light"] .why__bg {
   background:
     linear-gradient(180deg, var(--bg) 0%, rgba(246,247,244,0.9) 30%, rgba(246,247,244,0.9) 70%, var(--bg) 100%),
-    url("https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat fixed,
+    url("../assets/images/why-background.webp") center / cover no-repeat fixed,
     var(--bg);
 }
 :root[data-theme="light"] .why-card { background: rgba(255, 255, 255, 0.78); }
@@ -1095,6 +1102,76 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 
 :root[data-theme="light"] .footer { background: #e8ebe3; }
 :root[data-theme="light"] .toast { background: rgba(255, 255, 255, 0.97); border-color: rgba(80, 140, 0, 0.5); }
+
+/* ---------- 20b. International: language, currency, units, consent, legal ---------- */
+.lang-switch {
+  height: 44px; min-width: 44px; padding-inline: 0.6rem; flex-shrink: 0;
+  display: inline-grid; place-items: center;
+  border: 1px solid var(--border-strong); border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04); color: var(--text);
+  font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em;
+  transition: border-color var(--t), color var(--t);
+}
+.lang-switch:hover { border-color: var(--accent-text); color: var(--accent-text); }
+:root[data-theme="light"] .lang-switch { background: rgba(0, 0, 0, 0.03); }
+
+.pricing-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; margin-top: 1rem; }
+.pricing-controls .billing-toggle { margin-top: 0; }
+.currency-select select {
+  appearance: none; min-height: 48px;
+  padding: 0.6rem 2.5rem 0.6rem 1.1rem;
+  border: 1px solid var(--border); border-radius: var(--radius-pill);
+  background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23b6ff2e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.85rem center / 16px;
+  color: var(--text); font-size: 0.9rem; font-weight: 600; cursor: pointer;
+  transition: border-color var(--t);
+}
+.currency-select select:hover, .currency-select select:focus-visible { border-color: var(--accent-text); }
+.currency-select option { background: var(--surface); color: var(--text); }
+:root[data-theme="light"] .currency-select select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%233f7a00' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+.pricing-tax { margin-top: 1.75rem; text-align: center; color: var(--text-dim); font-size: 0.85rem; }
+
+.unit-toggle { margin-top: 0; justify-self: start; }
+.unit-toggle .billing-toggle__btn { padding: 0.5rem 1rem; font-size: 0.85rem; }
+.field__pair { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto; align-items: center; gap: 0.5rem; }
+.field__pair input { min-width: 0; }
+.bmi__grid > *, .bmi__card > * { min-width: 0; }
+/* Longer labels (German "Zurücksetzen") wrap onto a second row instead of overflowing */
+.form__actions { flex-wrap: wrap; }
+.form__actions .btn--block { flex: 1 1 10rem; }
+.form__actions .btn--ghost { flex: 1 0 auto; }
+.unit-toggle { max-width: 100%; }
+@media (max-width: 420px) {
+  .unit-toggle .billing-toggle__btn { padding: 0.5rem 0.75rem; font-size: 0.8rem; }
+  .navbar__actions { gap: 0.5rem; }
+  .lang-switch, .theme-toggle { width: 40px; min-width: 40px; height: 40px; padding-inline: 0; }
+}
+.field__pair span { color: var(--text-dim); font-size: 0.85rem; }
+
+.field--check { gap: 0.3rem; }
+.check { display: flex; align-items: flex-start; gap: 0.7rem; font-weight: 400 !important; font-size: 0.86rem !important; line-height: 1.5; cursor: pointer; }
+.check input { flex-shrink: 0; width: 20px; height: 20px; min-height: 0 !important; margin-top: 0.1rem; padding: 0 !important; accent-color: var(--accent-text); cursor: pointer; }
+.field .check > span { color: inherit; }
+.check a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+.field--check.has-error .check input { outline: 2px solid var(--danger); outline-offset: 2px; }
+.hp-field { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+.testimonials__sample { margin-top: 0.75rem; font-size: 0.85rem; color: var(--text-dim); }
+.footer__legal { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
+.footer__demo { flex-basis: 100%; font-size: 0.8rem; }
+
+/* Legal pages (privacy, impressum) */
+.legal-page { padding: calc(var(--nav-h, 80px) + 3rem) 0 5rem; }
+.legal-page .container { max-width: 780px; }
+.legal-page h1 { font-family: var(--font-display); font-size: clamp(2.4rem, 7vw, 3.6rem); font-weight: 800; line-height: 1; text-transform: uppercase; margin-bottom: 0.75rem; }
+.legal-page h2 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; text-transform: uppercase; margin: 2.5rem 0 0.75rem; }
+.legal-page p, .legal-page li { color: var(--text-muted); margin-bottom: 0.9rem; }
+.legal-page ul { list-style: disc; padding-left: 1.25rem; }
+.legal-page a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+.legal-page address { font-style: normal; color: var(--text); line-height: 1.7; margin-bottom: 1rem; }
+.legal-note { padding: 1rem 1.25rem; border: 1px solid var(--accent-text); border-radius: var(--radius-sm); background: var(--accent-soft); color: var(--text) !important; font-size: 0.9rem; }
+.legal-updated { font-size: 0.85rem; color: var(--text-dim) !important; }
 
 /* ---------- 21. Scroll reveal ---------- */
 .js .reveal {

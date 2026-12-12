@@ -8,6 +8,9 @@
   <meta name="theme-color" content="#f6f7f4">
   <link rel="icon" type="image/svg+xml" href="assets/images/logo-mark.svg">
   <link rel="canonical" href="https://ironpulsedemo.pages.dev/">
+  <link rel="alternate" hreflang="en" href="https://ironpulsedemo.pages.dev/">
+  <link rel="alternate" hreflang="de" href="https://ironpulsedemo.pages.dev/de/">
+  <link rel="alternate" hreflang="x-default" href="https://ironpulsedemo.pages.dev/">
 
   <!-- Link previews (WhatsApp, Facebook, LinkedIn, X) -->
   <meta property="og:type" content="website">
@@ -15,7 +18,7 @@
   <meta property="og:url" content="https://ironpulsedemo.pages.dev/">
   <meta property="og:title" content="IronPulse Fitness | Premium Gym in Austin, TX">
   <meta property="og:description" content="Elite equipment, certified coaches and programs built around your goals. Open 24/7 in Austin, Texas. Build your stronger self.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+  <meta property="og:image" content="https://ironpulsedemo.pages.dev/assets/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Rows of dumbbells inside the IronPulse gym">
@@ -23,14 +26,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="IronPulse Fitness | Premium Gym in Austin, TX">
   <meta name="twitter:description" content="Elite equipment, certified coaches and programs built around your goals. Open 24/7 in Austin, Texas.">
-  <meta name="twitter:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+  <meta name="twitter:image" content="https://ironpulsedemo.pages.dev/assets/images/og-image.jpg">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=5">
   <script>
     document.documentElement.classList.add("js");
     /* Apply theme before first paint: the visitor's saved choice, else light */
@@ -107,6 +106,7 @@
 
       <div class="navbar__actions">
         <a href="#membership" class="btn btn--primary btn--sm navbar__cta">Get Started <svg class="icon"><use href="#i-arrow"/></svg></a>
+        <a class="lang-switch" href="/de/" hreflang="de" lang="de" aria-label="Deutsche Version" title="Deutsch">DE</a>
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
           <svg class="i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
           <svg class="i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
@@ -157,7 +157,7 @@
       <div class="container about__grid">
         <div class="about__media reveal">
           <div class="media media--tall">
-            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1000&q=75" alt="Rows of dumbbells and benches on the IronPulse gym floor" loading="lazy" width="1000" height="1200">
+            <img src="assets/images/about-dumbbells.webp" alt="Rows of dumbbells and benches on the IronPulse gym floor" loading="lazy" width="1000" height="1200">
           </div>
           <div class="about__badge">
             <strong>8+</strong>
@@ -196,7 +196,7 @@
         <div class="grid grid--3">
           <article class="program-card reveal">
             <div class="media program-card__media">
-              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=75" alt="Athlete performing a heavy barbell lift" loading="lazy" width="800" height="600">
+              <img src="assets/images/program-strength.webp" alt="Athlete performing a heavy barbell lift" loading="lazy" width="800" height="600">
               <span class="program-card__icon"><svg><use href="#i-dumbbell"/></svg></span>
             </div>
             <div class="program-card__body">
@@ -208,7 +208,7 @@
 
           <article class="program-card reveal">
             <div class="media program-card__media">
-              <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=75" alt="Personal trainer guiding a client through an exercise" loading="lazy" width="800" height="600">
+              <img src="assets/images/program-personal.webp" alt="Personal trainer guiding a client through an exercise" loading="lazy" width="800" height="600">
               <span class="program-card__icon"><svg><use href="#i-person"/></svg></span>
             </div>
             <div class="program-card__body">
@@ -220,7 +220,7 @@
 
           <article class="program-card reveal">
             <div class="media program-card__media">
-              <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=75" alt="Athlete during a high-intensity CrossFit workout" loading="lazy" width="800" height="600">
+              <img src="assets/images/program-crossfit.webp" alt="Athlete during a high-intensity CrossFit workout" loading="lazy" width="800" height="600">
               <span class="program-card__icon"><svg><use href="#i-bolt"/></svg></span>
             </div>
             <div class="program-card__body">
@@ -232,7 +232,7 @@
 
           <article class="program-card reveal">
             <div class="media program-card__media">
-              <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=75" alt="Woman training with dumbbells for weight loss" loading="lazy" width="800" height="600">
+              <img src="assets/images/program-weight-loss.webp" alt="Woman training with dumbbells for weight loss" loading="lazy" width="800" height="600">
               <span class="program-card__icon"><svg><use href="#i-flame"/></svg></span>
             </div>
             <div class="program-card__body">
@@ -244,7 +244,7 @@
 
           <article class="program-card reveal">
             <div class="media program-card__media">
-              <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=800&q=75" alt="Cardio conditioning session in the gym" loading="lazy" width="800" height="600">
+              <img src="assets/images/program-cardio.webp" alt="Cardio conditioning session in the gym" loading="lazy" width="800" height="600">
               <span class="program-card__icon"><svg><use href="#i-heart"/></svg></span>
             </div>
             <div class="program-card__body">
@@ -256,7 +256,7 @@
 
           <article class="program-card reveal">
             <div class="media program-card__media">
-              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=75" alt="Person practising a yoga pose on a mat" loading="lazy" width="800" height="600">
+              <img src="assets/images/program-yoga.webp" alt="Person practicing a yoga pose on a mat" loading="lazy" width="800" height="600">
               <span class="program-card__icon"><svg><use href="#i-lotus"/></svg></span>
             </div>
             <div class="program-card__body">
@@ -283,8 +283,8 @@
         <div class="grid grid--3">
           <article class="trainer-card reveal">
             <div class="media trainer-card__media">
-              <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=75" alt="Portrait of trainer Rohit Sharma" loading="lazy" width="700" height="840">
-              <ul class="trainer-card__social" aria-label="Rohit Sharma on social media">
+              <img src="assets/images/trainer-1.webp" alt="Portrait of trainer Marcus Reed" loading="lazy" width="700" height="840">
+              <ul class="trainer-card__social" aria-label="Marcus Reed on social media">
                 <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#s-instagram"/></svg></a></li>
                 <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#s-facebook"/></svg></a></li>
                 <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#s-linkedin"/></svg></a></li>
@@ -292,7 +292,7 @@
             </div>
             <div class="trainer-card__body">
               <div>
-                <h3>Rohit Sharma</h3>
+                <h3>Marcus Reed</h3>
                 <p class="trainer-card__role">Strength &amp; Powerlifting Coach</p>
               </div>
               <span class="pill">8+ yrs</span>
@@ -301,8 +301,8 @@
 
           <article class="trainer-card reveal">
             <div class="media trainer-card__media">
-              <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=700&q=75" alt="Portrait of trainer Priya Nair" loading="lazy" width="700" height="840">
-              <ul class="trainer-card__social" aria-label="Priya Nair on social media">
+              <img src="assets/images/trainer-2.webp" alt="Portrait of trainer Sofia Alvarez" loading="lazy" width="700" height="840">
+              <ul class="trainer-card__social" aria-label="Sofia Alvarez on social media">
                 <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#s-instagram"/></svg></a></li>
                 <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#s-youtube"/></svg></a></li>
                 <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#s-linkedin"/></svg></a></li>
@@ -310,7 +310,7 @@
             </div>
             <div class="trainer-card__body">
               <div>
-                <h3>Priya Nair</h3>
+                <h3>Sofia Alvarez</h3>
                 <p class="trainer-card__role">Fitness &amp; Yoga Coach</p>
               </div>
               <span class="pill">6+ yrs</span>
@@ -319,8 +319,8 @@
 
           <article class="trainer-card reveal">
             <div class="media trainer-card__media">
-              <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=75" alt="Portrait of trainer Amit Desai" loading="lazy" width="700" height="840">
-              <ul class="trainer-card__social" aria-label="Amit Desai on social media">
+              <img src="assets/images/trainer-3.webp" alt="Portrait of trainer Daniel Weber" loading="lazy" width="700" height="840">
+              <ul class="trainer-card__social" aria-label="Daniel Weber on social media">
                 <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#s-instagram"/></svg></a></li>
                 <li><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg><use href="#s-x"/></svg></a></li>
                 <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#s-facebook"/></svg></a></li>
@@ -328,7 +328,7 @@
             </div>
             <div class="trainer-card__body">
               <div>
-                <h3>Amit Desai</h3>
+                <h3>Daniel Weber</h3>
                 <p class="trainer-card__role">CrossFit &amp; Conditioning Coach</p>
               </div>
               <span class="pill">7+ yrs</span>
@@ -346,9 +346,19 @@
           <h2 class="section-title reveal" id="membership-title">Choose the plan that <span class="text-accent">fits you</span></h2>
           <p class="section-lead reveal">No joining fee this month. Cancel or upgrade anytime.</p>
 
-          <div class="billing-toggle reveal" role="group" aria-label="Billing period">
-            <button type="button" class="billing-toggle__btn is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
-            <button type="button" class="billing-toggle__btn" data-billing="yearly" aria-pressed="false">Yearly <span class="billing-toggle__save">Save 20%</span></button>
+          <div class="pricing-controls reveal">
+            <div class="billing-toggle" role="group" aria-label="Billing period">
+              <button type="button" class="billing-toggle__btn is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
+              <button type="button" class="billing-toggle__btn" data-billing="yearly" aria-pressed="false">Yearly <span class="billing-toggle__save">Save 20%</span></button>
+            </div>
+            <label class="currency-select">
+              <span class="sr-only">Currency</span>
+              <select id="currency">
+                <option value="USD">$ USD</option>
+                <option value="GBP">£ GBP</option>
+                <option value="EUR">€ EUR</option>
+              </select>
+            </label>
           </div>
         </div>
 
@@ -357,7 +367,7 @@
             <h3 class="price-card__name">Basic</h3>
             <p class="price-card__desc">Everything you need to start training.</p>
             <p class="price-card__price">
-              <span class="price-card__amount" data-monthly="29">$29</span>
+              <span class="price-card__amount" data-usd="29" data-gbp="25" data-eur="29">$29</span>
               <span class="price-card__period">/month</span>
             </p>
             <p class="price-card__note" aria-live="polite">Billed monthly</p>
@@ -372,9 +382,9 @@
           <article class="price-card price-card--featured reveal" data-plan="Pro">
             <span class="price-card__badge">Most Popular</span>
             <h3 class="price-card__name">Pro</h3>
-            <p class="price-card__desc">Our members' favourite for real progress.</p>
+            <p class="price-card__desc">Our members' favorite for real progress.</p>
             <p class="price-card__price">
-              <span class="price-card__amount" data-monthly="59">$59</span>
+              <span class="price-card__amount" data-usd="59" data-gbp="49" data-eur="55">$59</span>
               <span class="price-card__period">/month</span>
             </p>
             <p class="price-card__note" aria-live="polite">Billed monthly</p>
@@ -391,7 +401,7 @@
             <h3 class="price-card__name">Elite</h3>
             <p class="price-card__desc">The complete, fully-coached experience.</p>
             <p class="price-card__price">
-              <span class="price-card__amount" data-monthly="99">$99</span>
+              <span class="price-card__amount" data-usd="99" data-gbp="85" data-eur="95">$99</span>
               <span class="price-card__period">/month</span>
             </p>
             <p class="price-card__note" aria-live="polite">Billed monthly</p>
@@ -404,6 +414,7 @@
             <button type="button" class="btn btn--outline btn--block plan-btn">Choose Elite</button>
           </article>
         </div>
+        <p class="pricing-tax reveal" id="pricing-tax">Prices in US dollars, plus applicable sales tax.</p>
       </div>
     </section>
 
@@ -420,8 +431,8 @@
         <div class="grid grid--3 why__grid">
           <div class="why-card reveal"><span class="why-card__icon"><svg><use href="#i-dumbbell"/></svg></span><h3>Premium Equipment</h3><p>Commercial-grade machines, free weights and turf zones maintained daily.</p></div>
           <div class="why-card reveal"><span class="why-card__icon"><svg><use href="#i-badge"/></svg></span><h3>Certified Professionals</h3><p>Internationally certified coaches who know how to get results safely.</p></div>
-          <div class="why-card reveal"><span class="why-card__icon"><svg><use href="#i-clock"/></svg></span><h3>Flexible Timings</h3><p>Open 24/7 with staffed hours from 6 AM to 12 AM, every day of the week.</p></div>
-          <div class="why-card reveal"><span class="why-card__icon"><svg><use href="#i-sparkle"/></svg></span><h3>Clean &amp; Hygienic</h3><p>Hourly sanitisation, fresh towels and spotless locker rooms and showers.</p></div>
+          <div class="why-card reveal"><span class="why-card__icon"><svg><use href="#i-clock"/></svg></span><h3>Flexible Timings</h3><p>Open 24/7 with staffed hours from 6 AM to midnight, every day of the week.</p></div>
+          <div class="why-card reveal"><span class="why-card__icon"><svg><use href="#i-sparkle"/></svg></span><h3>Clean &amp; Hygienic</h3><p>Hourly sanitization, fresh towels and spotless locker rooms and showers.</p></div>
           <div class="why-card reveal"><span class="why-card__icon"><svg><use href="#i-clipboard"/></svg></span><h3>Customized Workout Plans</h3><p>Personal programs built from your assessment and adjusted as you progress.</p></div>
           <div class="why-card reveal"><span class="why-card__icon"><svg><use href="#i-users"/></svg></span><h3>Community &amp; Motivation</h3><p>Challenges, group classes and events that keep you showing up.</p></div>
         </div>
@@ -433,7 +444,8 @@
       <div class="container">
         <div class="section-head section-head--center">
           <p class="eyebrow reveal">Testimonials</p>
-          <h2 class="section-title reveal" id="testimonials-title">Real members. <span class="text-accent">Real results.</span></h2>
+          <h2 class="section-title reveal" id="testimonials-title">Member <span class="text-accent">stories.</span></h2>
+          <p class="section-lead reveal testimonials__sample">Sample reviews for this demo website.</p>
         </div>
 
         <div class="grid grid--3">
@@ -442,10 +454,10 @@
             <div class="rating" role="img" aria-label="Rated 5 out of 5">
               <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
             </div>
-            <blockquote>IronPulse has completely transformed my fitness journey. I lost 14 kg in six months and the trainers kept me motivated every single week. Best decision I've made.</blockquote>
+            <blockquote>IronPulse has completely transformed my fitness journey. I lost 30 lb in six months and the trainers kept me motivated every single week. Best decision I've made.</blockquote>
             <figcaption class="testimonial__author">
-              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&h=160&q=75" alt="" loading="lazy" width="56" height="56">
-              <div><strong>Sneha Patil</strong><span>Pro Member · 1 year</span></div>
+              <img src="assets/images/member-1.webp" alt="" loading="lazy" width="56" height="56">
+              <div><strong>Emily Carter</strong><span>Pro Member · 1 year</span></div>
             </figcaption>
           </figure>
 
@@ -454,10 +466,10 @@
             <div class="rating" role="img" aria-label="Rated 5 out of 5">
               <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
             </div>
-            <blockquote>The equipment is top-notch and never crowded thanks to 24/7 access. Rohit's strength program added 40 kg to my deadlift. The community here is unmatched.</blockquote>
+            <blockquote>The equipment is top-notch and never crowded thanks to 24/7 access. Marcus's strength program added 90 lb to my deadlift. The community here is unmatched.</blockquote>
             <figcaption class="testimonial__author">
-              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&h=160&q=75" alt="" loading="lazy" width="56" height="56">
-              <div><strong>Karan Mehta</strong><span>Elite Member · 2 years</span></div>
+              <img src="assets/images/member-2.webp" alt="" loading="lazy" width="56" height="56">
+              <div><strong>James Walker</strong><span>Elite Member · 2 years</span></div>
             </figcaption>
           </figure>
 
@@ -468,8 +480,8 @@
             </div>
             <blockquote>As a beginner I was nervous, but the staff made me feel at home from day one. The yoga and mobility classes fixed my back pain. Clean, friendly and professional.</blockquote>
             <figcaption class="testimonial__author">
-              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&h=160&q=75" alt="" loading="lazy" width="56" height="56">
-              <div><strong>Arjun Kulkarni</strong><span>Basic Member · 8 months</span></div>
+              <img src="assets/images/member-3.webp" alt="" loading="lazy" width="56" height="56">
+              <div><strong>Lukas Hoffmann</strong><span>Basic Member · 8 months</span></div>
             </figcaption>
           </figure>
         </div>
@@ -498,14 +510,28 @@
 
         <div class="card bmi__card reveal">
           <form id="bmi-form" class="form" novalidate>
+            <div class="billing-toggle unit-toggle" role="group" aria-label="Units">
+              <button type="button" class="billing-toggle__btn is-active" data-units="metric" aria-pressed="true">Metric (cm, kg)</button>
+              <button type="button" class="billing-toggle__btn" data-units="imperial" aria-pressed="false">US (ft, lb)</button>
+            </div>
             <div class="form__row">
-              <div class="field">
+              <div class="field" data-unit="metric">
                 <label for="bmi-height">Height (cm)</label>
                 <input type="number" id="bmi-height" name="height" inputmode="decimal" placeholder="e.g. 170" min="50" max="272" step="0.1" aria-describedby="bmi-height-error">
                 <p class="field__error" id="bmi-height-error" aria-live="polite"></p>
               </div>
+              <div class="field" data-unit="imperial" hidden>
+                <label for="bmi-feet">Height (ft, in)</label>
+                <div class="field__pair">
+                  <input type="number" id="bmi-feet" name="feet" inputmode="numeric" placeholder="5" min="1" max="8" step="1" aria-describedby="bmi-feet-error">
+                  <span aria-hidden="true">ft</span>
+                  <input type="number" id="bmi-inches" name="inches" inputmode="decimal" placeholder="7" min="0" max="11.9" step="0.1" aria-label="Inches" aria-describedby="bmi-feet-error">
+                  <span aria-hidden="true">in</span>
+                </div>
+                <p class="field__error" id="bmi-feet-error" aria-live="polite"></p>
+              </div>
               <div class="field">
-                <label for="bmi-weight">Weight (kg)</label>
+                <label for="bmi-weight" id="bmi-weight-label">Weight (kg)</label>
                 <input type="number" id="bmi-weight" name="weight" inputmode="decimal" placeholder="e.g. 65" min="10" max="350" step="0.1" aria-describedby="bmi-weight-error">
                 <p class="field__error" id="bmi-weight-error" aria-live="polite"></p>
               </div>
@@ -552,7 +578,7 @@
               <li><span class="info-list__icon"><svg><use href="#i-pin"/></svg></span><div><h3>Address</h3><p>245 Iron Avenue, Suite 100,<br>Austin, TX 78701, USA</p></div></li>
               <li><span class="info-list__icon"><svg><use href="#i-phone"/></svg></span><div><h3>Phone</h3><p><a href="tel:+15125550147">+1 (512) 555-0147</a></p></div></li>
               <li><span class="info-list__icon"><svg><use href="#i-mail"/></svg></span><div><h3>Email</h3><p><a href="mailto:info@ironpulse.fit">info@ironpulse.fit</a></p></div></li>
-              <li><span class="info-list__icon"><svg><use href="#i-clock"/></svg></span><div><h3>Opening Hours</h3><p>Gym floor: 24/7 for members<br>Staffed: Mon – Sun, 6 AM – 12 AM</p></div></li>
+              <li><span class="info-list__icon"><svg><use href="#i-clock"/></svg></span><div><h3>Opening Hours</h3><p>Gym floor: 24/7 for members<br>Staffed: Mon – Sun, 6 AM – midnight</p></div></li>
             </ul>
 
             <div class="map">
@@ -563,7 +589,9 @@
 
           <div class="card contact__form-card reveal">
             <h3 class="contact__form-title">Send us a message</h3>
-            <form id="contact-form" class="form" novalidate>
+            <!-- To receive messages: create a free form at formspree.io and paste its URL into data-endpoint,
+                 e.g. data-endpoint="https://formspree.io/f/abcd1234". Left empty, the form runs in demo mode. -->
+            <form id="contact-form" class="form" novalidate data-endpoint="">
               <div class="form__row">
                 <div class="field">
                   <label for="c-name">Full name <span aria-hidden="true">*</span></label>
@@ -585,7 +613,7 @@
                 <div class="field">
                   <label for="c-interest">Interested in</label>
                   <select id="c-interest" name="interest">
-                    <option value="">General enquiry</option>
+                    <option value="">General inquiry</option>
                     <optgroup label="Membership">
                       <option value="Basic Plan">Basic Plan</option>
                       <option value="Pro Plan">Pro Plan</option>
@@ -607,12 +635,21 @@
                 <textarea id="c-message" name="message" rows="5" placeholder="Tell us about your goals…" required aria-describedby="c-message-error"></textarea>
                 <p class="field__error" id="c-message-error" aria-live="polite"></p>
               </div>
+              <div class="field field--check">
+                <label class="check" for="c-consent">
+                  <input type="checkbox" id="c-consent" name="consent" value="yes" required aria-describedby="c-consent-error">
+                  <span>I agree that IronPulse may use my details to reply to my message. Read our <a href="privacy.html">Privacy Policy</a>. <span aria-hidden="true">*</span></span>
+                </label>
+                <p class="field__error" id="c-consent-error" aria-live="polite"></p>
+              </div>
+              <!-- Spam trap: hidden from people, bots fill it in -->
+              <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
               <button type="submit" class="btn btn--primary btn--block" id="contact-submit">
                 <span class="btn__label">Send Message</span>
                 <svg class="icon btn__icon"><use href="#i-arrow"/></svg>
                 <span class="spinner" aria-hidden="true"></span>
               </button>
-              <p class="form__note">This is a demo form. No message is actually sent.</p>
+              <p class="form__note" id="form-note">Demo form: no message is actually sent.</p>
             </form>
 
             <div class="form-success" id="form-success" role="status" hidden>
@@ -684,14 +721,19 @@
           <li><svg><use href="#i-pin"/></svg>245 Iron Avenue, Austin, TX 78701</li>
           <li><svg><use href="#i-phone"/></svg><a href="tel:+15125550147">+1 (512) 555-0147</a></li>
           <li><svg><use href="#i-mail"/></svg><a href="mailto:info@ironpulse.fit">info@ironpulse.fit</a></li>
-          <li><svg><use href="#i-clock"/></svg>Mon – Sun: 6 AM – 12 AM</li>
+          <li><svg><use href="#i-clock"/></svg>Mon – Sun: 6 AM – midnight</li>
         </ul>
       </div>
     </div>
 
     <div class="container footer__bottom">
       <p>&copy; <span id="year">2026</span> IronPulse Fitness. All rights reserved.</p>
-      <p>Images courtesy of <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>
+      <ul class="footer__legal">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="impressum.html">Legal Notice (Impressum)</a></li>
+        <li>Images: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></li>
+      </ul>
+      <p class="footer__demo">Demo website. The business, team, reviews and contact details are fictional.</p>
     </div>
   </footer>
 
@@ -702,6 +744,6 @@
     <span id="toast-text"></span>
   </div>
 
-  <script src="js/script.js?v=5"></script>
+  <script src="js/script.js?v=6"></script>
 </body>
 </html>

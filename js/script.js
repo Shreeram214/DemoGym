@@ -428,9 +428,11 @@
     },
     phone(v) {
       if (!v) return "Please enter your phone number.";
-      if (!/^[+\d][\d\s()-]*$/.test(v)) return "Phone can only contain digits, spaces, +, - and ().";
+      // Accepts US "(512) 555-0147", UK "07700 900123", DE "030/12345678", FR "01.23.45.67.89"
+      if (!/^[+\d(][\d\s().\/-]*$/.test(v)) return "Phone can only contain digits, spaces, +, -, /, . and ().";
+      // International range: US 10 digits (+1 → 11), UK/EU up to 15 (E.164 max)
       const digits = v.replace(/\D/g, "");
-      if (digits.length < 10 || digits.length > 13) return "Please enter a valid 10-digit phone number.";
+      if (digits.length < 7 || digits.length > 15) return "Please enter a valid phone number. Include your country code if you're outside the US.";
       return "";
     },
     message(v) {

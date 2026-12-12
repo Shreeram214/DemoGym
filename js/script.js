@@ -237,7 +237,7 @@
   });
 
   /* ---------- Pricing: billing toggle ---------- */
-  const formatINR = (n) => "₹" + n.toLocaleString("en-IN");
+  const formatUSD = (n) => "$" + n.toLocaleString("en-US");
   const billingBtns = $$(".billing-toggle__btn");
   const priceCards = $$(".price-card");
 
@@ -256,10 +256,10 @@
 
       amountEl.classList.add("is-changing");
       setTimeout(() => {
-        amountEl.textContent = formatINR(perMonth);
+        amountEl.textContent = formatUSD(perMonth);
         noteEl.textContent =
           mode === "yearly"
-            ? `Billed yearly · ${formatINR(perMonth * 12)} (save ${formatINR((monthly - perMonth) * 12)})`
+            ? `Billed yearly · ${formatUSD(perMonth * 12)} (save ${formatUSD((monthly - perMonth) * 12)})`
             : "Billed monthly";
         amountEl.classList.remove("is-changing");
       }, 180);
